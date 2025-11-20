@@ -20,21 +20,23 @@
     <title>Base Apparel coming soon page</title>
   </head>
   <body>
-    <img src="images/logo.svg" />
-
-    <picture>
-      <source srcset="images/hero-mobile.jpg" media="(max-width: 400px)" />
-      <img src="images/hero-desktop.jpg" alt="hero-image" />
-    </picture>
-
-    <h1>We're coming soon</h1>
-
-    <p>
-      Hello fellow shoppers! We're currently building our new fashion store. Add
-      your email below to stay up-to-date with announcements and our launch
-      deals.
-    </p>
-
-    <input type="email" placeholder="Email Address" />
+    <div class="max-width-wrapper">
+      <div class="logo-img"><img src="images/logo.svg" /></div>
+      <div class="hero-img">
+        <picture>
+          <source srcset="images/hero-mobile.jpg" media="(max-width: 500px)" />
+          <img src="images/hero-desktop.jpg" alt="hero-image" />
+        </picture>
+      </div>
+      <div class="text-form">
+        <h1><span>We're</span> coming soon</h1>
+        <p>
+          Hello fellow shoppers! We're currently building our new fashion store.
+          Add your email below to stay up-to-date with announcements and our
+          launch deals.
+        </p>
+        <input type="email" placeholder="Email Address" />
+      </div>
+    </div>
   </body>
 </html>
